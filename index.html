@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoChain - Simulasi Blockchain</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🔗 CryptoChain Simulator</h1>
+        <p>Demo Kriptografi: Hashing (SHA-256) & Immutability Blockchain</p>
+        
+        <div class="input-section">
+            <input type="text" id="dataInput" placeholder="Masukkan data transaksi (misal: A kirim 50 koin ke B)...">
+            <button onclick="addNewBlock()">Tambah Blok Baru</button>
+        </div>
+
+        <div id="blockchain-container">
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
